@@ -25,9 +25,31 @@ a{color:#f2d98c}a:hover{color:#ffffff}
 .rbtn{width:52px;height:52px;border-radius:50%;border:1px solid rgba(242,217,140,.5);background:rgba(4,23,13,.55);color:var(--gold2);display:grid;place-items:center;cursor:pointer;backdrop-filter:blur(8px);transition:all .3s}
 .rbtn:hover{background:var(--gold);color:#1b1404}
 /* nav */
-.nav{position:absolute;top:0;left:0;right:0;z-index:30}
-.nav a{color:var(--cream);text-decoration:none;font-size:13px;font-weight:600;letter-spacing:.06em;padding:12px 2px;opacity:.85}
+.nav{position:fixed;top:0;left:0;right:0;z-index:50;transition:background .4s,box-shadow .4s,backdrop-filter .4s}
+.nav.solid{background:rgba(4,23,13,.82);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);box-shadow:0 1px 0 rgba(217,180,90,.22)}
+.navin{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:76px}
+.nav a{color:var(--cream);text-decoration:none;font-size:13px;font-weight:600;letter-spacing:.06em;padding:12px 2px;opacity:.85;position:relative}
 .nav a:hover{opacity:1;color:var(--gold2)}
+.nav .logo{font-family:'Cormorant Garamond',serif;font-size:28px;font-weight:700;letter-spacing:.16em;opacity:1;color:#f2d98c;white-space:nowrap}
+.nav .logo span{font-family:Manrope,sans-serif;font-size:10px;letter-spacing:.3em;color:#b4c7b3;margin-left:12px;font-weight:700}
+.links{display:flex;gap:22px;flex-wrap:wrap}
+.links a.cur{opacity:1;color:var(--gold2)}
+.links a::after{content:'';position:absolute;left:0;right:0;bottom:6px;height:1px;background:var(--gold2);transform:scaleX(0);transition:transform .35s}
+.links a.cur::after,.links a:hover::after{transform:scaleX(1)}
+.burger{display:none;width:46px;height:46px;border-radius:50%;border:1px solid rgba(242,217,140,.5);background:rgba(4,23,13,.55);cursor:pointer;flex-direction:column;align-items:center;justify-content:center;gap:5px}
+.burger span{display:block;width:18px;height:2px;background:var(--gold2);transition:transform .3s,opacity .3s}
+.nav.open .burger span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.nav.open .burger span:nth-child(2){opacity:0}
+.nav.open .burger span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+@media (max-width:1080px){
+ .burger{display:flex}
+ .links{position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;padding:8px clamp(20px,4vw,56px) 20px;background:rgba(4,23,13,.96);backdrop-filter:blur(12px);border-bottom:1px solid rgba(217,180,90,.25);transform:translateY(-8px);opacity:0;pointer-events:none;transition:opacity .3s,transform .3s}
+ .links a{font-size:17px;padding:14px 0;border-bottom:1px solid rgba(242,217,140,.1)}
+ .links a::after{display:none}
+ .nav.open .links{opacity:1;transform:none;pointer-events:auto}
+ .nav.open{background:rgba(4,23,13,.96)}
+}
+section[id]{scroll-margin-top:70px}
 /* hero illustration anims */
 .rays{transform-box:fill-box;transform-origin:center;animation:spin 90s linear infinite}
 @keyframes spin{to{transform:rotate(360deg)}}
@@ -137,6 +159,8 @@ a{color:#f2d98c}a:hover{color:#ffffff}
 @keyframes fbub{from{transform:translateY(0);opacity:1}to{transform:translateY(-110px);opacity:0}}
 #pg-fac g[id^="fx-"]{transition:filter .3s}
 #pg-fac[data-hl="0"] #fx-filter,#pg-fac[data-hl="1"] #fx-rinse,#pg-fac[data-hl="2"] #fx-fill,#pg-fac[data-hl="3"] #fx-cap,#pg-fac[data-hl="4"] #fx-label,#pg-fac[data-hl="5"] #fx-pack{filter:drop-shadow(0 0 10px rgba(246,220,140,.9))}
+.facscroll{overflow-x:auto;border-radius:30px;scrollbar-width:thin;scrollbar-color:rgba(217,180,90,.5) transparent}
+@media (max-width:760px){.fac{min-width:860px;border-radius:22px}.facscroll{border-radius:22px}.facscroll::after{content:"← листайте цех →";display:block;text-align:center;font-size:11px;letter-spacing:.3em;color:rgba(242,217,140,.8);padding:10px 0 0;position:sticky;left:0;width:100%}}
 .facbar{display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between;margin-top:16px}
 .facsteps{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px}
 .facsteps li{display:flex;align-items:center;gap:10px;padding:10px 14px;border-radius:14px;border:1px solid rgba(217,180,90,.35);background:rgba(4,23,13,.75);font-size:13px;font-weight:600;cursor:default;transition:border-color .3s,background .3s}

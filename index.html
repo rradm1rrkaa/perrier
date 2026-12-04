@@ -111,10 +111,11 @@
 </svg>
 <div class="shade" style="background: linear-gradient(90deg, rgba(4,23,13,.82) 0%, rgba(4,23,13,.35) 45%, rgba(4,23,13,0) 70%), linear-gradient(0deg, #04170d 0%, rgba(4,23,13,0) 22%)"></div>
 
-<nav class="nav" aria-label="Разделы">
-<div class="wrap" style="display: flex; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap; min-height: 84px">
-<a href="#top" style="font-family: 'Cormorant Garamond', serif; font-size: 28px; font-weight: 700; letter-spacing: .16em; opacity: 1; color: #f2d98c">PERRIER<span style="font-family: Manrope, sans-serif; font-size: 10px; letter-spacing: .3em; color: #b4c7b3; margin-left: 12px; font-weight: 700">ИССЛЕДОВАНИЕ</span></a>
-<div style="display: flex; gap: 22px; flex-wrap: wrap">
+<nav class="nav" id="pg-nav" aria-label="Разделы">
+<div class="wrap navin">
+<a href="#top" class="logo">PERRIER<span>ИССЛЕДОВАНИЕ</span></a>
+<button class="burger" id="pg-burger" aria-label="Открыть меню" aria-expanded="false" aria-controls="pg-links"><span></span><span></span><span></span></button>
+<div class="links" id="pg-links">
 <a href="#minerals">Состав</a><a href="#history">История</a><a href="#source">Источник</a><a href="#factory">Завод</a><a href="#research">Исследование</a><a href="#segments">Сегменты</a><a href="#market">Рынок</a><a href="#price">Цены</a>
 </div>
 </div>
@@ -467,7 +468,8 @@
 </div>
 <p class="lead rv d2" style="max-width: 440px">При розливе в очищенную воду возвращают газ из того же источника. Каждую бутылку и банку Perrier выпускают только здесь.</p>
 </div>
-<div class="fac rv" id="pg-fac" style="margin-top: 40px">
+<div class="facscroll rv" style="margin-top: 40px">
+<div class="fac" id="pg-fac">
 <svg viewBox="0 0 1400 600" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Линия розлива: вода из скважины проходит очистку, бутылки ополаскивают, наливают воду и возвращают газ источника, закручивают золотую крышку, клеят этикетку и укладывают в ящики">
 <defs>
 <linearGradient id="fWall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" style="stop-color:#123a26"></stop><stop offset="1" style="stop-color:#081f13"></stop></linearGradient>
@@ -564,6 +566,7 @@
 </g>
 
 </svg>
+</div>
 </div>
 <div class="facbar">
 <ol class="facsteps" id="pg-facsteps">
@@ -836,5 +839,6 @@
 <script src="js/bottle.js"></script>
 <script src="js/app.js"></script>
 <script src="js/factory.js"></script>
+<script src="js/nav.js"></script>
 </body>
 </html>
