@@ -145,6 +145,7 @@ a{color:#f2d98c}a:hover{color:#ffffff}
 .facctl{display:flex;align-items:center;gap:14px}
 .facctl b{color:var(--cream);font-size:14px;letter-spacing:.05em}
 /* bento & cards */
+.segstats .bignum{font-size:clamp(46px,4.4vw,68px)!important;white-space:nowrap}
 .bento{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:18px}
 .tile{position:relative;border-radius:26px;overflow:hidden;border:1px solid rgba(217,180,90,.25);background:rgba(7,42,22,.72);backdrop-filter:blur(10px);padding:28px}
 .tile.cream{background:#f3ead2;color:#16301f;border-color:#f3ead2}
