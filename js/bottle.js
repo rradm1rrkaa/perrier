@@ -385,5 +385,5 @@
     return { cv: cv, draw: draw };
   }
 
-  global.PerrierBottle = { create: create };
+  global.PerrierBottle = { create: create, GLASS_PROFILE: GLASS_PROFILE, CAP_PROFILE: CAP_PROFILE, sampleProfile: sampleProfile };
 })(window);

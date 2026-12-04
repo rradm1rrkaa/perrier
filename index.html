@@ -458,60 +458,116 @@
 </div>
 <p class="lead rv d2" style="max-width: 440px">При розливе в очищенную воду возвращают газ из того же источника. Каждую бутылку и банку Perrier выпускают только здесь.</p>
 </div>
-<div class="fac rv" style="margin-top: 40px">
-<svg viewBox="0 0 1400 600" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Цех розлива: бутылки едут по конвейеру под арочными окнами, их наполняют, закручивают золотые крышки и наклеивают этикетки">
+<div class="fac rv" id="pg-fac" style="margin-top: 40px">
+<svg viewBox="0 0 1400 600" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Линия розлива: вода из скважины проходит очистку, бутылки ополаскивают, наливают воду и возвращают газ источника, закручивают золотую крышку, клеят этикетку и укладывают в ящики">
 <defs>
 <linearGradient id="fWall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" style="stop-color:#123a26"></stop><stop offset="1" style="stop-color:#081f13"></stop></linearGradient>
 <linearGradient id="fWin" x1="0" y1="0" x2="0" y2="1"><stop offset="0" style="stop-color:#fff1c2"></stop><stop offset="1" style="stop-color:#d9b45a"></stop></linearGradient>
-<linearGradient id="fBeam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" style="stop-color:#f6dc8c;stop-opacity:.28"></stop><stop offset="1" style="stop-color:#f6dc8c;stop-opacity:0"></stop></linearGradient>
+<linearGradient id="fBeam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" style="stop-color:#f6dc8c;stop-opacity:.22"></stop><stop offset="1" style="stop-color:#f6dc8c;stop-opacity:0"></stop></linearGradient>
 <linearGradient id="fMetal" x1="0" y1="0" x2="1" y2="0"><stop offset="0" style="stop-color:#56655d"></stop><stop offset=".5" style="stop-color:#cfd8d1"></stop><stop offset="1" style="stop-color:#45524b"></stop></linearGradient>
-<linearGradient id="fTank" x1="0" y1="0" x2="1" y2="0"><stop offset="0" style="stop-color:#3b4a42"></stop><stop offset=".45" style="stop-color:#b9c6be"></stop><stop offset="1" style="stop-color:#2e3a34"></stop></linearGradient>
-<linearGradient id="fLiq" x1="0" y1="0" x2="0" y2="1"><stop offset="0" style="stop-color:#b8f0c8"></stop><stop offset="1" style="stop-color:#2a8a49"></stop></linearGradient>
-<pattern id="fBelt" width="20" height="18" patternUnits="userSpaceOnUse"><rect width="20" height="18" style="fill:#18251d"></rect><rect width="10" height="18" style="fill:#24372b"></rect></pattern>
-<pattern id="fRid" width="6" height="30" patternUnits="userSpaceOnUse"><rect width="6" height="30" style="fill:#c18f2f"></rect><rect width="3" height="30" style="fill:#f6dc8c"></rect></pattern>
-<clipPath id="fBottleClip"><path d="M25 10 L35 10 L35 30 C36 50 48 75 52 100 C55 120 54 140 48 146 Q30 150 12 146 C6 140 5 120 8 100 C12 75 24 50 25 30 Z"></path></clipPath>
-<clipPath id="fCapClip"><rect x="21" y="0" width="18" height="14" rx="2"></rect></clipPath>
+<linearGradient id="fTank" x1="0" y1="0" x2="1" y2="0"><stop offset="0" style="stop-color:#3b4a42"></stop><stop offset=".45" style="stop-color:#c4d0c8"></stop><stop offset="1" style="stop-color:#2e3a34"></stop></linearGradient>
+<linearGradient id="fGlass" x1="0" y1="0" x2="1" y2="0"><stop offset="0" style="stop-color:#06401a"></stop><stop offset=".22" style="stop-color:#1f8a36"></stop><stop offset=".34" style="stop-color:#b9f0b0"></stop><stop offset=".46" style="stop-color:#2a9a3c"></stop><stop offset=".8" style="stop-color:#137028"></stop><stop offset="1" style="stop-color:#053815"></stop></linearGradient>
+<linearGradient id="fWater" x1="0" y1="0" x2="0" y2="1"><stop offset="0" style="stop-color:#d8ffd6;stop-opacity:.75"></stop><stop offset="1" style="stop-color:#9fe8a8;stop-opacity:.55"></stop></linearGradient>
+<linearGradient id="fGold" x1="0" y1="0" x2="1" y2="0"><stop offset="0" style="stop-color:#a87a22"></stop><stop offset=".45" style="stop-color:#f8e3a0"></stop><stop offset="1" style="stop-color:#9a6d1b"></stop></linearGradient>
+<linearGradient id="fBand" x1="0" y1="0" x2="0" y2="1"><stop offset="0" style="stop-color:#f8d34a"></stop><stop offset="1" style="stop-color:#c99512"></stop></linearGradient>
+<linearGradient id="fCrate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" style="stop-color:#c9a467"></stop><stop offset="1" style="stop-color:#8a6a3a"></stop></linearGradient>
+<pattern id="fBelt" width="24" height="16" patternUnits="userSpaceOnUse"><rect width="24" height="16" style="fill:#18251d"></rect><rect width="12" height="16" style="fill:#27392d"></rect></pattern>
+<pattern id="fKnurl" width="3" height="20" patternUnits="userSpaceOnUse"><rect width="3" height="20" style="fill:#b78a2c"></rect><rect width="1.4" height="20" style="fill:#f6dc8c"></rect></pattern>
+<clipPath id="fbClip" clipPathUnits="userSpaceOnUse"><path id="fbShapeClip" d=""></path></clipPath>
 </defs>
+
+<!-- стены и окна -->
 <rect width="1400" height="600" fill="url(#fWall)"></rect>
-<g>
-<path d="M100 360 V140 A70 70 0 0 1 240 140 V360 Z M330 360 V140 A70 70 0 0 1 470 140 V360 Z M560 360 V140 A70 70 0 0 1 700 140 V360 Z M790 360 V140 A70 70 0 0 1 930 140 V360 Z M1020 360 V140 A70 70 0 0 1 1160 140 V360 Z" fill="url(#fWin)" opacity=".85"></path>
-<path d="M170 70 V360 M100 220 H240 M100 290 H240 M400 70 V360 M330 220 H470 M330 290 H470 M630 70 V360 M560 220 H700 M560 290 H700 M860 70 V360 M790 220 H930 M790 290 H930 M1090 70 V360 M1020 220 H1160 M1020 290 H1160" style="stroke:#0d2a1a;stroke-width:6"></path>
-<path class="beam" d="M100 360 L240 360 L330 600 L120 600 Z M560 360 L700 360 L790 600 L580 600 Z M1020 360 L1160 360 L1250 600 L1040 600 Z" fill="url(#fBeam)"></path>
+<g opacity=".9">
+<path d="M330 330 V130 A60 60 0 0 1 450 130 V330 Z M570 330 V130 A60 60 0 0 1 690 130 V330 Z M810 330 V130 A60 60 0 0 1 930 130 V330 Z M1050 330 V130 A60 60 0 0 1 1170 130 V330 Z" fill="url(#fWin)" opacity=".55"></path>
+<path d="M390 70 V330 M330 200 H450 M330 265 H450 M630 70 V330 M570 200 H690 M570 265 H690 M870 70 V330 M810 200 H930 M810 265 H930 M1110 70 V330 M1050 200 H1170 M1050 265 H1170" style="stroke:#0d2a1a;stroke-width:6"></path>
+<path class="beam" d="M330 330 L450 330 L520 600 L350 600 Z M810 330 L930 330 L1000 600 L830 600 Z" fill="url(#fBeam)"></path>
 </g>
-<rect y="40" width="1400" height="14" fill="#2e3a34"></rect>
-<rect y="60" width="1400" height="8" fill="#22302a"></rect>
-<g><rect x="1240" y="150" width="120" height="260" rx="20" fill="url(#fTank)"></rect><rect x="1240" y="200" width="120" height="6" fill="#2e3a34"></rect><rect x="1240" y="330" width="120" height="6" fill="#2e3a34"></rect>
-<path d="M1300 150 V60" style="stroke:#56655d;stroke-width:10"></path></g>
-<rect y="470" width="1400" height="130" fill="#071a10"></rect>
-<rect x="0" y="446" width="1400" height="18" fill="#0f1a14"></rect>
-<g style="clip-path:inset(0)"><rect class="belt" x="0" y="428" width="1440" height="18" fill="url(#fBelt)"></rect></g>
-<circle cx="20" cy="437" r="12" fill="url(#fMetal)"></circle><circle cx="1380" cy="437" r="12" fill="url(#fMetal)"></circle>
-<g style="fill:url(#fMetal)"><rect x="80" y="464" width="12" height="60"></rect><rect x="560" y="464" width="12" height="60"></rect><rect x="1040" y="464" width="12" height="60"></rect></g>
-<rect x="414" y="60" width="12" height="190" fill="url(#fMetal)"></rect>
-<g class="noz"><rect x="402" y="246" width="36" height="40" rx="6" fill="url(#fMetal)"></rect><rect x="414" y="284" width="12" height="12" fill="#7c8a82"></rect></g>
-<rect class="jet" x="418" y="296" width="4" height="40" style="fill:#c8f3d2;opacity:.9"></rect>
-<text x="420" y="236" style="font-family:Manrope,sans-serif;font-size:12px;fill:#f2d98c;text-anchor:middle;letter-spacing:.15em;font-weight:700">НАЛИВ + CO₂</text>
-<rect x="794" y="60" width="12" height="200" fill="url(#fMetal)"></rect>
-<g class="capper"><rect x="772" y="256" width="56" height="50" rx="8" fill="url(#fMetal)"></rect><rect x="780" y="302" width="40" height="8" fill="#3b4741"></rect></g>
-<text x="800" y="236" style="font-family:Manrope,sans-serif;font-size:12px;fill:#f2d98c;text-anchor:middle;letter-spacing:.15em;font-weight:700">КРЫШКА</text>
-<g transform="translate(1080 320)"><rect x="-30" y="-100" width="60" height="80" rx="8" fill="#2e3a34"></rect><circle class="roller" cx="0" cy="-60" r="26" style="fill:#e8c874;stroke:#0b4a22;stroke-width:6;stroke-dasharray:10 8"></circle><rect x="-4" y="-20" width="8" height="40" fill="#56655d"></rect></g>
-<text x="1080" y="196" style="font-family:Manrope,sans-serif;font-size:12px;fill:#f2d98c;text-anchor:middle;letter-spacing:.15em;font-weight:700">ЭТИКЕТКА</text>
-<g>
-<g class="bt" style="animation-delay:0s"><g transform="translate(-30 278)"><path d="M25 10 L35 10 L35 30 C36 50 48 75 52 100 C55 120 54 140 48 146 Q30 150 12 146 C6 140 5 120 8 100 C12 75 24 50 25 30 Z" fill="url(#pGlass)" opacity=".95"></path><g style="clip-path:url(#fBottleClip)"><rect class="bliq" x="0" y="36" width="60" height="114" fill="url(#fLiq)" opacity=".55"></rect></g><g class="blbl"><rect x="7" y="74" width="46" height="10" fill="#e8c874"></rect><ellipse cx="30" cy="79" rx="13" ry="11" fill="#0b4a22" style="stroke:#f6efdc;stroke-width:1.5"></ellipse></g><g class="bcap"><g style="clip-path:url(#fCapClip)"><rect class="btw" x="10" y="0" width="40" height="14" fill="url(#fRid)"></rect></g></g></g></g>
-<g class="bt" style="animation-delay:-2s"><g transform="translate(-30 278)"><path d="M25 10 L35 10 L35 30 C36 50 48 75 52 100 C55 120 54 140 48 146 Q30 150 12 146 C6 140 5 120 8 100 C12 75 24 50 25 30 Z" fill="url(#pGlass)" opacity=".95"></path><g style="clip-path:url(#fBottleClip)"><rect class="bliq" x="0" y="36" width="60" height="114" fill="url(#fLiq)" opacity=".55"></rect></g><g class="blbl"><rect x="7" y="74" width="46" height="10" fill="#e8c874"></rect><ellipse cx="30" cy="79" rx="13" ry="11" fill="#0b4a22" style="stroke:#f6efdc;stroke-width:1.5"></ellipse></g><g class="bcap"><g style="clip-path:url(#fCapClip)"><rect class="btw" x="10" y="0" width="40" height="14" fill="url(#fRid)"></rect></g></g></g></g>
-<g class="bt" style="animation-delay:-4s"><g transform="translate(-30 278)"><path d="M25 10 L35 10 L35 30 C36 50 48 75 52 100 C55 120 54 140 48 146 Q30 150 12 146 C6 140 5 120 8 100 C12 75 24 50 25 30 Z" fill="url(#pGlass)" opacity=".95"></path><g style="clip-path:url(#fBottleClip)"><rect class="bliq" x="0" y="36" width="60" height="114" fill="url(#fLiq)" opacity=".55"></rect></g><g class="blbl"><rect x="7" y="74" width="46" height="10" fill="#e8c874"></rect><ellipse cx="30" cy="79" rx="13" ry="11" fill="#0b4a22" style="stroke:#f6efdc;stroke-width:1.5"></ellipse></g><g class="bcap"><g style="clip-path:url(#fCapClip)"><rect class="btw" x="10" y="0" width="40" height="14" fill="url(#fRid)"></rect></g></g></g></g>
-<g class="bt" style="animation-delay:-6s"><g transform="translate(-30 278)"><path d="M25 10 L35 10 L35 30 C36 50 48 75 52 100 C55 120 54 140 48 146 Q30 150 12 146 C6 140 5 120 8 100 C12 75 24 50 25 30 Z" fill="url(#pGlass)" opacity=".95"></path><g style="clip-path:url(#fBottleClip)"><rect class="bliq" x="0" y="36" width="60" height="114" fill="url(#fLiq)" opacity=".55"></rect></g><g class="blbl"><rect x="7" y="74" width="46" height="10" fill="#e8c874"></rect><ellipse cx="30" cy="79" rx="13" ry="11" fill="#0b4a22" style="stroke:#f6efdc;stroke-width:1.5"></ellipse></g><g class="bcap"><g style="clip-path:url(#fCapClip)"><rect class="btw" x="10" y="0" width="40" height="14" fill="url(#fRid)"></rect></g></g></g></g>
-<g class="bt" style="animation-delay:-8s"><g transform="translate(-30 278)"><path d="M25 10 L35 10 L35 30 C36 50 48 75 52 100 C55 120 54 140 48 146 Q30 150 12 146 C6 140 5 120 8 100 C12 75 24 50 25 30 Z" fill="url(#pGlass)" opacity=".95"></path><g style="clip-path:url(#fBottleClip)"><rect class="bliq" x="0" y="36" width="60" height="114" fill="url(#fLiq)" opacity=".55"></rect></g><g class="blbl"><rect x="7" y="74" width="46" height="10" fill="#e8c874"></rect><ellipse cx="30" cy="79" rx="13" ry="11" fill="#0b4a22" style="stroke:#f6efdc;stroke-width:1.5"></ellipse></g><g class="bcap"><g style="clip-path:url(#fCapClip)"><rect class="btw" x="10" y="0" width="40" height="14" fill="url(#fRid)"></rect></g></g></g></g>
-<g class="bt" style="animation-delay:-10s"><g transform="translate(-30 278)"><path d="M25 10 L35 10 L35 30 C36 50 48 75 52 100 C55 120 54 140 48 146 Q30 150 12 146 C6 140 5 120 8 100 C12 75 24 50 25 30 Z" fill="url(#pGlass)" opacity=".95"></path><g style="clip-path:url(#fBottleClip)"><rect class="bliq" x="0" y="36" width="60" height="114" fill="url(#fLiq)" opacity=".55"></rect></g><g class="blbl"><rect x="7" y="74" width="46" height="10" fill="#e8c874"></rect><ellipse cx="30" cy="79" rx="13" ry="11" fill="#0b4a22" style="stroke:#f6efdc;stroke-width:1.5"></ellipse></g><g class="bcap"><g style="clip-path:url(#fCapClip)"><rect class="btw" x="10" y="0" width="40" height="14" fill="url(#fRid)"></rect></g></g></g></g>
-<g class="bt" style="animation-delay:-12s"><g transform="translate(-30 278)"><path d="M25 10 L35 10 L35 30 C36 50 48 75 52 100 C55 120 54 140 48 146 Q30 150 12 146 C6 140 5 120 8 100 C12 75 24 50 25 30 Z" fill="url(#pGlass)" opacity=".95"></path><g style="clip-path:url(#fBottleClip)"><rect class="bliq" x="0" y="36" width="60" height="114" fill="url(#fLiq)" opacity=".55"></rect></g><g class="blbl"><rect x="7" y="74" width="46" height="10" fill="#e8c874"></rect><ellipse cx="30" cy="79" rx="13" ry="11" fill="#0b4a22" style="stroke:#f6efdc;stroke-width:1.5"></ellipse></g><g class="bcap"><g style="clip-path:url(#fCapClip)"><rect class="btw" x="10" y="0" width="40" height="14" fill="url(#fRid)"></rect></g></g></g></g>
-<g class="bt" style="animation-delay:-14s"><g transform="translate(-30 278)"><path d="M25 10 L35 10 L35 30 C36 50 48 75 52 100 C55 120 54 140 48 146 Q30 150 12 146 C6 140 5 120 8 100 C12 75 24 50 25 30 Z" fill="url(#pGlass)" opacity=".95"></path><g style="clip-path:url(#fBottleClip)"><rect class="bliq" x="0" y="36" width="60" height="114" fill="url(#fLiq)" opacity=".55"></rect></g><g class="blbl"><rect x="7" y="74" width="46" height="10" fill="#e8c874"></rect><ellipse cx="30" cy="79" rx="13" ry="11" fill="#0b4a22" style="stroke:#f6efdc;stroke-width:1.5"></ellipse></g><g class="bcap"><g style="clip-path:url(#fCapClip)"><rect class="btw" x="10" y="0" width="40" height="14" fill="url(#fRid)"></rect></g></g></g></g>
+<rect y="40" width="1400" height="12" fill="#2e3a34"></rect>
+
+<!-- 1. очистка: скважины → фильтры -->
+<g id="fx-filter">
+<path class="fpipe" d="M24 600 V250" style="stroke:#9fe3ff"></path>
+<path class="fpipe gas" d="M10 600 V120 H560" style="stroke:#f2d98c"></path>
+<rect x="88" y="130" width="54" height="200" rx="27" fill="url(#fTank)"></rect>
+<rect x="160" y="130" width="54" height="200" rx="27" fill="url(#fTank)"></rect>
+<rect x="88" y="200" width="54" height="5" fill="#2e3a34"></rect><rect x="160" y="200" width="54" height="5" fill="#2e3a34"></rect>
+<rect x="88" y="270" width="54" height="5" fill="#2e3a34"></rect><rect x="160" y="270" width="54" height="5" fill="#2e3a34"></rect>
+<path class="fpipe" d="M24 250 H88 M142 300 H160 M214 160 H250 V96 H540" style="stroke:#9fe3ff"></path>
+<text x="151" y="116" class="fsign" data-n="1">ОЧИСТКА ВОДЫ</text>
+<text x="30" y="590" class="fsmall">H₂O + CO₂ из скважин</text>
 </g>
+
+<!-- конвейер -->
+<rect x="0" y="456" width="1400" height="16" fill="#0f1a14"></rect>
+<rect id="fx-belt" x="-24" y="440" width="1448" height="16" fill="url(#fBelt)"></rect>
+<rect y="472" width="1400" height="128" fill="#071a10"></rect>
+<g style="fill:url(#fMetal)"><rect x="80" y="472" width="12" height="70"></rect><rect x="500" y="472" width="12" height="70"></rect><rect x="920" y="472" width="12" height="70"></rect><rect x="1180" y="472" width="12" height="70"></rect></g>
+
+<!-- бутылки (создаются скриптом) -->
+<g id="fx-bottles"></g>
+
+<!-- 2. ополаскивание -->
+<g id="fx-rinse" transform="translate(300 0)">
+<rect x="-46" y="240" width="92" height="40" rx="8" fill="url(#fMetal)"></rect>
+<rect x="-6" y="52" width="12" height="190" fill="url(#fMetal)"></rect>
+<g id="fx-spray" opacity="0" style="stroke:#c8f3ff;stroke-width:2.4;stroke-linecap:round;stroke-dasharray:4 6">
+<path class="fspray" d="M-30 282 L-24 300"></path><path class="fspray" d="M-12 282 L-10 304"></path><path class="fspray" d="M12 282 L10 304"></path><path class="fspray" d="M30 282 L24 300"></path>
+</g>
+<text x="0" y="228" class="fsign" data-n="2">ОПОЛАСКИВАНИЕ</text>
+</g>
+
+<!-- 3. налив воды + CO₂ -->
+<g id="fx-fill" transform="translate(540 0)">
+<rect x="-70" y="78" width="140" height="44" rx="22" fill="url(#fTank)"></rect>
+<rect x="-6" y="120" width="12" height="80" fill="url(#fMetal)"></rect>
+<g id="fx-noz"><rect x="-16" y="196" width="32" height="40" rx="6" fill="url(#fMetal)"></rect><rect x="-5" y="234" width="10" height="12" fill="#7c8a82"></rect>
+<rect id="fx-jet" x="-2" y="246" width="4" height="40" style="fill:#d8ffd6;opacity:.9" transform="scale(1 0)"></rect></g>
+<text x="0" y="66" class="fsign" data-n="3">НАЛИВ + ГАЗ ИСТОЧНИКА</text>
+</g>
+
+<!-- 4. крышка -->
+<g id="fx-cap" transform="translate(780 0)">
+<rect x="-6" y="52" width="12" height="150" fill="url(#fMetal)"></rect>
+<g id="fx-head"><rect x="-26" y="196" width="52" height="46" rx="8" fill="url(#fMetal)"></rect><rect x="-18" y="238" width="36" height="6" fill="#3b4741"></rect>
+<g id="fx-hcap"><rect x="-12" y="244" width="24" height="16" rx="2" fill="url(#fKnurl)"></rect></g></g>
+<text x="0" y="184" class="fsign" data-n="4">ЗОЛОТАЯ КРЫШКА</text>
+</g>
+
+<!-- 5. этикетка -->
+<g id="fx-label" transform="translate(1020 0)">
+<rect x="34" y="250" width="54" height="170" rx="8" fill="#2e3a34"></rect>
+<circle id="fx-roll1" cx="61" cy="300" r="22" style="fill:#e8c874;stroke:#0b4a22;stroke-width:6;stroke-dasharray:9 7"></circle>
+<circle id="fx-roll2" cx="61" cy="372" r="14" style="fill:#f6efdc;stroke:#56655d;stroke-width:4;stroke-dasharray:6 6"></circle>
+<path d="M44 380 L34 382" style="stroke:#e8c874;stroke-width:4"></path>
+<text x="61" y="236" class="fsign" data-n="5">ЭТИКЕТКА</text>
+</g>
+
+<!-- 6. упаковка -->
+<g id="fx-pack">
+<path d="M1210 456 L1400 456 L1400 600 L1210 600 Z" fill="#06150d"></path>
+<g transform="translate(1230 470)">
+<rect width="150" height="96" rx="4" fill="url(#fCrate)"></rect>
+<rect y="20" width="150" height="10" fill="#7a5a2e" opacity=".6"></rect>
+<text x="75" y="66" style="font-family:'Cormorant Garamond',serif;font-size:26px;font-weight:700;fill:#2a1d0c;text-anchor:middle">Perrier</text>
+</g>
+<text x="1305" y="590" class="fsign" data-n="6">УПАКОВКА</text>
+</g>
+
 </svg>
-<div style="position: absolute; left: 20px; top: 20px; display: flex; flex-wrap: wrap; gap: 10px">
-<div class="chipf"><i>1</i>Очистка воды</div>
-<div class="chipf"><i>2</i>Возврат газа источника</div>
-<div class="chipf"><i>3</i>Золотая крышка</div>
-<div class="chipf"><i>4</i>Этикетка и упаковка</div>
+</div>
+<div class="facbar">
+<ol class="facsteps" id="pg-facsteps">
+<li data-st="0"><i>1</i>Очистка воды</li>
+<li data-st="1"><i>2</i>Ополаскивание</li>
+<li data-st="2"><i>3</i>Налив + газ источника</li>
+<li data-st="3"><i>4</i>Золотая крышка</li>
+<li data-st="4"><i>5</i>Этикетка</li>
+<li data-st="5"><i>6</i>Упаковка</li>
+</ol>
+<div class="facctl">
+<span class="hint">Разлито: <b id="pg-faccount">0</b></span>
+<button class="rbtn" id="pg-facplay" aria-label="Пауза"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4" height="14"></rect><rect x="14" y="5" width="4" height="14"></rect></svg></button>
 </div>
 </div>
 <div class="bento" style="margin-top: 18px">
@@ -770,5 +826,6 @@
 </div>
 <script src="js/bottle.js"></script>
 <script src="js/app.js"></script>
+<script src="js/factory.js"></script>
 </body>
 </html>

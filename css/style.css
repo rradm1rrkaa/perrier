@@ -122,32 +122,28 @@ a{color:#f2d98c}a:hover{color:#ffffff}
 .srcpanel{animation:segin .6s cubic-bezier(.2,.8,.1,1)}
 @keyframes segin{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
 /* factory */
-.fac{position:relative;border-radius:30px;overflow:hidden;border:1px solid rgba(217,180,90,.3);height:600px;background:#0a2416}
-.fac svg{position:absolute;inset:0;width:100%;height:100%}
-.belt{animation:belt .5s linear infinite}
-@keyframes belt{to{transform:translateX(-20px)}}
-.bt{animation:bt 16s linear infinite}
-@keyframes bt{from{transform:translateX(-120px)}to{transform:translateX(1520px)}}
-.bliq{transform-box:fill-box;transform-origin:50% 100%;animation:bliq 16s linear infinite;animation-delay:inherit}
-@keyframes bliq{0%,29%{transform:scaleY(0)}34%,100%{transform:scaleY(1)}}
-.bcap{animation:bcap 16s linear infinite;animation-delay:inherit}
-@keyframes bcap{0%,53.5%{transform:translateY(-70px);opacity:0}54.5%{opacity:1}57%,100%{transform:translateY(0);opacity:1}}
-.btw{animation:btw 16s linear infinite;animation-delay:inherit}
-@keyframes btw{0%,57%{transform:translateX(0)}62%,100%{transform:translateX(-18px)}}
-.blbl{transform-box:fill-box;transform-origin:50% 50%;animation:blbl 16s linear infinite;animation-delay:inherit}
-@keyframes blbl{0%,74%{transform:scaleX(0);opacity:0}77%,100%{transform:scaleX(1);opacity:1}}
-.noz{animation:noz 2s ease-in-out infinite}
-@keyframes noz{0%,30%{transform:translateY(-34px)}48%,76%{transform:translateY(0)}92%,100%{transform:translateY(-34px)}}
-.jet{transform-box:fill-box;transform-origin:50% 0;animation:jet 2s linear infinite}
-@keyframes jet{0%,50%{transform:scaleY(0)}53%,74%{transform:scaleY(1)}77%,100%{transform:scaleY(0)}}
-.capper{animation:capper 2s cubic-bezier(.5,0,.2,1) infinite}
-@keyframes capper{0%,12%{transform:translateY(-46px)}28%,88%{transform:translateY(0)}100%{transform:translateY(-46px)}}
-.bt *{animation-delay:inherit}
-.roller{transform-box:fill-box;transform-origin:center;animation:spin 1.2s linear infinite}
+.fac{position:relative;border-radius:30px;overflow:hidden;border:1px solid rgba(217,180,90,.3);background:#0a2416;aspect-ratio:1400/600}
+.fac svg{position:absolute;inset:0;width:100%;height:100%;display:block}
 .beam{animation:beam 6s ease-in-out infinite}
 @keyframes beam{50%{opacity:.08}}
-.chipf{display:flex;align-items:center;gap:10px;padding:10px 14px;border-radius:14px;border:1px solid rgba(217,180,90,.35);background:rgba(4,23,13,.75);backdrop-filter:blur(8px);font-size:13px;font-weight:600}
-.chipf i{font-style:normal;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;font-size:12px;background:var(--gold);color:#1b1404;font-weight:800}
+.fsign{font-family:Manrope,sans-serif;font-size:12px;fill:#f2d98c;text-anchor:middle;letter-spacing:.15em;font-weight:700;paint-order:stroke;stroke:#0b2617;stroke-width:5px;stroke-linejoin:round}
+.fsmall{font-family:Manrope,sans-serif;font-size:11px;fill:#cfe2cf;font-weight:700;letter-spacing:.08em}
+.fpipe{fill:none;stroke-width:5;stroke-dasharray:8 12;stroke-linecap:round;animation:fall 1.2s linear infinite reverse}
+.fpipe.gas{stroke-width:4;animation-duration:1.6s}
+.fspray{animation:fall .5s linear infinite}
+.fnum circle{fill:#d9b45a;stroke:#04170d;stroke-width:3}
+.fnum text{font:800 13px Manrope,sans-serif;fill:#1b1404;text-anchor:middle}
+.fbub{fill:rgba(230,255,230,.8);animation:fbub 1.8s linear infinite}
+@keyframes fbub{from{transform:translateY(0);opacity:1}to{transform:translateY(-110px);opacity:0}}
+#pg-fac g[id^="fx-"]{transition:filter .3s}
+#pg-fac[data-hl="0"] #fx-filter,#pg-fac[data-hl="1"] #fx-rinse,#pg-fac[data-hl="2"] #fx-fill,#pg-fac[data-hl="3"] #fx-cap,#pg-fac[data-hl="4"] #fx-label,#pg-fac[data-hl="5"] #fx-pack{filter:drop-shadow(0 0 10px rgba(246,220,140,.9))}
+.facbar{display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between;margin-top:16px}
+.facsteps{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px}
+.facsteps li{display:flex;align-items:center;gap:10px;padding:10px 14px;border-radius:14px;border:1px solid rgba(217,180,90,.35);background:rgba(4,23,13,.75);font-size:13px;font-weight:600;cursor:default;transition:border-color .3s,background .3s}
+.facsteps li:hover{border-color:var(--gold2);background:rgba(217,180,90,.14)}
+.facsteps i{font-style:normal;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;font-size:12px;background:var(--gold);color:#1b1404;font-weight:800}
+.facctl{display:flex;align-items:center;gap:14px}
+.facctl b{color:var(--cream);font-size:14px;letter-spacing:.05em}
 /* bento & cards */
 .bento{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:18px}
 .tile{position:relative;border-radius:26px;overflow:hidden;border:1px solid rgba(217,180,90,.25);background:rgba(7,42,22,.72);backdrop-filter:blur(10px);padding:28px}
@@ -191,7 +187,6 @@ a{color:#f2d98c}a:hover{color:#ffffff}
  .scene{height:560px}
  .b2wrap{width:300px;height:520px;margin:-260px 0 0 -150px}
  .cell{transform-origin:center}
- .fac{height:440px}
  .pc{flex-basis:290px}
 }
 @media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}}
